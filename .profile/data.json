@@ -1,7 +1,7 @@
 {
- "key": "2b0ecaa3",
- "stars": 10,
- "contributions": 213,
+ "key": "84410732",
+ "stars": 11,
+ "contributions": 214,
  "repos": 7,
  "followers": 2,
  "languages": [
@@ -128,7 +128,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 4,
     "today": true
    },
@@ -136,16 +136,16 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 5
  },
  "pins": [
   {
    "name": "ghostly-vpn",
    "url": "https://github.com/Nelxi/ghostly-vpn",
-   "text": "👻 Ghostly VPN — VPN-сервис ghostlyvpn.com и его официальное приложение с открытым кодом: Android, Windows, macOS, Linux. Xray + mihomo: VLESS · Reality · XHTTP · Hysteria2 · Clash",
+   "text": "👻 Ghostly VPN (Гостли ВПН) — VPN-сервис на ghostlyvpn.com и его официальное приложение с открытым кодом для Android, Windows, macOS и Linux. Xray + mihomo: VLESS · Reality · XHTTP · Hysteria2 · Clash",
    "fork": false,
-   "stars": 10,
+   "stars": 11,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -165,9 +165,9 @@
   {
    "name": "ghostly-vpn",
    "url": "https://github.com/Nelxi/ghostly-vpn",
-   "text": "👻 Ghostly VPN — VPN-сервис ghostlyvpn.com и его официальное приложение с открытым кодом: Android, Windows, macOS, Linux. Xray + mihomo: VLESS · Reality · XHTTP · Hysteria2 · Clash",
+   "text": "👻 Ghostly VPN (Гостли ВПН) — VPN-сервис на ghostlyvpn.com и его официальное приложение с открытым кодом для Android, Windows, macOS и Linux. Xray + mihomo: VLESS · Reality · XHTTP · Hysteria2 · Clash",
    "fork": false,
-   "stars": 10,
+   "stars": 11,
    "language": "Kotlin",
    "topics": [
     "android",
