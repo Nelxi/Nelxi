@@ -59,7 +59,7 @@
       },
       {
         "icon": "rocket_launch",
-        "label": "Ghostly VPN — открытый VPN-клиент и сервис ghostlynex.fun"
+        "label": "Ghostly VPN: сервис на ghostlyvpn.com и открытый клиент"
       },
       {
         "icon": "public",
@@ -180,8 +180,8 @@
     "items": [
       {
         "icon": "language",
-        "label": "ghostlynex.fun",
-        "url": "https://ghostlynex.fun",
+        "label": "ghostlyvpn.com",
+        "url": "https://ghostlyvpn.com/",
         "style": "filled"
       },
       {
